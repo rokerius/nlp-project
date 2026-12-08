@@ -1,0 +1,13 @@
+{
+  "n_docs": 3000,
+  "seconds": 27.13795812500757,
+  "peak_child_rss_mib": 298.8125,
+  "threads": 2,
+  "repeat_docs": 4113,
+  "max_repeated_score_diff": 0.0,
+  "same_pred": true,
+  "same_csv": true,
+  "stress_docs": 23,
+  "device": "CPU",
+  "platform": "Darwin arm64"
+}

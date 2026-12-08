@@ -1,0 +1,52 @@
+{
+  "method": "ensemble",
+  "model": "results/submission/crawl_fold.joblib",
+  "threshold": -0.5941818126157592,
+  "calibration": {
+    "en": {
+      "n_human": 478,
+      "n_llm": 121,
+      "fp": 16,
+      "tp": 99,
+      "fpr": 0.03347280334728033,
+      "tpr": 0.8181818181818182
+    },
+    "ru": {
+      "n_human": 118,
+      "n_llm": 70,
+      "fp": 35,
+      "tp": 65,
+      "fpr": 0.2966101694915254,
+      "tpr": 0.9285714285714286
+    }
+  },
+  "calibration_predictions": "results/submission/crawl_calibration.csv",
+  "crawls": [
+    "CC-MAIN-2018-51",
+    "CC-MAIN-2019-51",
+    "CC-MAIN-2020-50",
+    "CC-MAIN-2021-49",
+    "CC-MAIN-2022-49",
+    "CC-MAIN-2023-50",
+    "CC-MAIN-2024-51",
+    "CC-MAIN-2025-51",
+    "CC-MAIN-2026-47"
+  ],
+  "rows_scored": 2637,
+  "domains": [
+    "wikidot.com",
+    "ucoz.ru",
+    "kremlin.ru",
+    "my1.ru",
+    "mit.edu",
+    "ning.com",
+    "karelia.ru",
+    "pankeewa.org.ru",
+    "weebly.com",
+    "booklikes.com",
+    "rospotrebnadzor.ru",
+    "webcindario.com"
+  ],
+  "seed": 42,
+  "interval_replicates": 3000
+}

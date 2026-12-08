@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "documents": 4252,
+  "groups": 2039,
+  "excluded_pairs": {},
+  "by_split": {
+    "train": 2264,
+    "val": 760,
+    "test": 757,
+    "ood": 471
+  },
+  "by_language": {
+    "en": 3262,
+    "ru": 990
+  },
+  "by_generator": {
+    "human": 2039,
+    "ChatGPT": 880,
+    "BLOOMZ": 560,
+    "Cohere": 240,
+    "Dolly-v2": 240,
+    "text-davinci-003": 240,
+    "Qwen/Qwen3.6-35B-A3B": 53
+  },
+  "by_mode": {
+    "m4_original_prompt": 2160,
+    "human": 2039,
+    "rewrite": 16,
+    "continuation": 14,
+    "topic": 12,
+    "summary": 11
+  },
+  "by_domain": {
+    "wikipedia": 1831,
+    "ruATD": 940,
+    "wikihow": 904,
+    "forum": 311,
+    "science": 160,
+    "web": 106
+  }
+}

@@ -1,0 +1,10 @@
+.bin/
+.venv/
+.cache/
+.tmp/
+__pycache__/
+*.pyc
+data/
+artifacts/
+results/
+public.parquet

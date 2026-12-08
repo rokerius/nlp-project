@@ -1,0 +1,98 @@
+[
+  {
+    "id": "3c3176e0eb532075",
+    "label": 0,
+    "lang": "en",
+    "generator": "human",
+    "score": 5.287241705543134,
+    "excerpt": "Introduction This is part three of the “Blazor: Zero to Hero” article series. Before getting into the Part III article series, let’s have a Glimpse at Part I and Part II articles, Part I Blazor is a framework to build Interactive Web UIs using C# and HTML. The initial release was in 2018 by Microsof"
+  },
+  {
+    "id": "046547328d2645e0",
+    "label": 0,
+    "lang": "en",
+    "generator": "human",
+    "score": 4.781402338888645,
+    "excerpt": "Fortem Australia is a not-for-profit organisation that supports the mental fitness and wellbeing of first responder families. Every day, more than 300,000 first responders keep our communities safe. They are backed up by their families: partners, children and parents. All of them hold vital and chal"
+  },
+  {
+    "id": "9e1b07cacf3d2ad9",
+    "label": 0,
+    "lang": "ru",
+    "generator": "human",
+    "score": 4.0325738022737365,
+    "excerpt": "## Было завершено расследования относительно дела главы \"Технобанка\" По данному делу проходит Владислав Коцаренко, который был председателем наблюдательского совета \"Технобанка\" и еще другие лица. Согласно информации, финансистов обвиняют в совершении преступлений, которые были предусмотрены статьям"
+  },
+  {
+    "id": "0b2429323d56a380",
+    "label": 0,
+    "lang": "en",
+    "generator": "human",
+    "score": 3.927944666258442,
+    "excerpt": "Carsharing is a great way to a greener and more environmental-friendly future. One of the ways to get there is electric mobility which reduces pollution and noise in the inner cities. We are very proud to offer you a wide range of electric vehicles and green providers in your Free2Move app from a la"
+  },
+  {
+    "id": "cd5497f36c34b5b4",
+    "label": 0,
+    "lang": "en",
+    "generator": "human",
+    "score": 3.917433496217759,
+    "excerpt": "Mambo is a full-featured, award-winning content management system that can be used for everything from simple websites to complex corporate applications. It is used all over the world to power government portals, corporate intranets and extranets, ecommerce sites, nonprofit outreach, schools, church"
+  },
+  {
+    "id": "c3a34388efc9f241",
+    "label": 0,
+    "lang": "en",
+    "generator": "human",
+    "score": 3.430142276331462,
+    "excerpt": "Albania: In-depth PEST insights By MarketLine Albania: In-depth PEST Insights Summary This PEST country analysis report on Albania provides a holistic view of the country, with insightful analysis of current and future issues, supplemented with relevant quantitative dat... | Jun 2018 | $ 350 | ---|-"
+  },
+  {
+    "id": "b989033592730463",
+    "label": 1,
+    "lang": "en",
+    "generator": "DeepSeek-V4-Flash-0731",
+    "score": -7.9478091871326715,
+    "excerpt": "## LBA 2012: What new gear will tempt you this year? It's only the third day of the year. I've already ordered a tripod and strap, and I committed to my first lens of the year on the second day, paying on the third. Come on, riff, you're letting us down! --- I'm also hoping for a 24mm; it's about th"
+  },
+  {
+    "id": "d6a4edea4bb83e8d",
+    "label": 1,
+    "lang": "en",
+    "generator": "Qwen3.5-122B-A10B-FP8-fix",
+    "score": -7.762874895093528,
+    "excerpt": "### nothing happened we were positioned in the corner of the club, his hands inside my trousers before I vanished, concealing myself behind roses in the taxi. he chuckles and claims he will drop me off, the movement nauseates me. the driver believes I am going to be ill and refuses to activate the a"
+  },
+  {
+    "id": "740f4e3701e92a80",
+    "label": 1,
+    "lang": "en",
+    "generator": "DeepSeek-V4-Flash-0731",
+    "score": -7.265144794230489,
+    "excerpt": "## Advice wanted: Cheap 2nd hand forks for Scrooge 1. **oldgwegg** \\- Member Someone in my other thread really criticized my Marzocchi MZ Comp forks (basically a coil spring with no oil or air), and it got to me. They’re on my *cough* 2004 Dawes Watoga *cough*. Since I’ve never ridden a bike with pr"
+  },
+  {
+    "id": "9e52b65c9dc0158a",
+    "label": 1,
+    "lang": "en",
+    "generator": "Qwen2-72B-Instruct",
+    "score": -6.9598978210531675,
+    "excerpt": "# setns(2) - English ## NAME setns - reassociates a thread with a namespace ## OVERVIEW **#define _GNU_SOURCE** /* See feature_test_macros(7) */ **#include <sched.h>** **int setns(int* _fd_*, int* _nstype_*);** ## DESCRIPTION The file descriptor specified, referring to a namespace, is reassociated i"
+  },
+  {
+    "id": "884a1a12b7964fe8",
+    "label": 1,
+    "lang": "en",
+    "generator": "Qwen2-72B-Instruct",
+    "score": -6.9236365574392025,
+    "excerpt": "# August 11, 1986 - The annual celebration of military unit 03525, established in honor of the day the military unit was formed. ### Memorial Dates * January 18, 2020 #### On January 18, 1979, the combat team of the 53rd NIIIP MO (now the Plesetsk cosmodrome), from launch complex №43/3, launched a \""
+  },
+  {
+    "id": "0738452c1ef84c12",
+    "label": 1,
+    "lang": "en",
+    "generator": "DeepSeek-V4-Flash-0731",
+    "score": -6.775588643217148,
+    "excerpt": "## Navy warship sunk by German sub in WWII finally located A private dive team has discovered the final U.S. Navy vessel lost to a German submarine during World War II, situated just a few miles off Maine's coast. The USS Eagle PE-56 sank on April 23, 1945, and was initially attributed to a boiler e"
+  }
+]
